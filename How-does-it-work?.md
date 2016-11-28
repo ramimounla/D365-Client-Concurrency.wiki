@@ -1,0 +1,1 @@
+The sequence diagram below described each interaction step.
